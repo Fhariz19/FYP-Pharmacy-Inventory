@@ -1,0 +1,149 @@
+medicine_id,medicine_name,category,dosage_form,brand_type,unit_cost_egp,list_price_egp,supplier_id,reorder_level_units,is_active
+MED0001,Paracetamol Regular Device,Pain Relief,Device,Branded,14.38,18.55,SUP006,32,False
+MED0002,Amoxicillin Standard Cream,Antibiotics,Cream,Generic,167.82,216.61,SUP004,27,True
+MED0003,Vitamin C Regular Solution,Vitamins & Supplements,Solution,Generic,136.14,192.72,SUP002,30,True
+MED0004,Omeprazole Plus Spray,Digestive Health,Spray,Branded,20.38,30.78,SUP006,68,True
+MED0005,Cetirizine Low Tablet,Allergy & Respiratory,Tablet,Generic,134.13,197.15,SUP006,64,True
+MED0006,Moisturizing Cream Low Tablet,Dermatology,Tablet,Branded,57.49,71.4,SUP002,11,True
+MED0007,Antiseptic Solution Regular Syrup,First Aid,Syrup,Generic,120.34,163.98,SUP006,21,True
+MED0008,Blood Pressure Support Low Syrup,Chronic Care,Syrup,Generic,167.18,249.94,SUP003,79,True
+MED0009,Hand Sanitizer Standard Capsule,Personal Care,Capsule,Generic,156.19,187.23,SUP005,72,True
+MED0010,Digital Thermometer Plus Syrup,Medical Devices,Syrup,Branded,154.62,232.83,SUP008,36,False
+MED0011,Ibuprofen Low Gel,Pain Relief,Gel,Generic,55.59,84.88,SUP001,52,True
+MED0012,Azithromycin Regular Spray,Antibiotics,Spray,Branded,33.16,39.29,SUP002,25,True
+MED0013,Vitamin D Regular Device,Vitamins & Supplements,Device,Branded,169.92,222.06,SUP003,29,False
+MED0014,Antacid Regular Tablet,Digestive Health,Tablet,Generic,146.34,188.37,SUP001,51,True
+MED0015,Loratadine Low Gel,Allergy & Respiratory,Gel,Generic,87.52,100.13,SUP008,20,True
+MED0016,Antiseptic Cream Low Syrup,Dermatology,Syrup,Branded,9.46,11.54,SUP002,42,False
+MED0017,Sterile Dressing Standard Spray,First Aid,Spray,Generic,153.5,212.96,SUP005,72,True
+MED0018,Glucose Test Strips Standard Capsule,Chronic Care,Capsule,Generic,47.46,56.63,SUP006,73,True
+MED0019,Skin Cleanser Regular Gel,Personal Care,Gel,Generic,22.28,26.04,SUP001,68,True
+MED0020,Blood Pressure Monitor Standard Syrup,Medical Devices,Syrup,Generic,35.08,43.84,SUP002,45,True
+MED0021,Naproxen Low Tablet,Pain Relief,Tablet,Generic,105.96,139.3,SUP008,43,True
+MED0022,Cefalexin Standard Cream,Antibiotics,Cream,Branded,68.66,104.2,SUP004,79,False
+MED0023,Multivitamin Plus Spray,Vitamins & Supplements,Spray,Generic,92.27,136.14,SUP002,40,False
+MED0024,Oral Rehydration Salts Low Gel,Digestive Health,Gel,Generic,66.77,89.34,SUP006,52,True
+MED0025,Saline Spray Plus Solution,Allergy & Respiratory,Solution,Generic,114.79,151.12,SUP002,12,True
+MED0026,Skin Relief Ointment Standard Syrup,Dermatology,Syrup,Generic,93.58,137.32,SUP007,11,False
+MED0027,Bandage Roll Regular Spray,First Aid,Spray,Generic,25.46,33.38,SUP004,35,True
+MED0028,Heart Health Product Regular Spray,Chronic Care,Spray,Generic,71.08,103.61,SUP005,38,False
+MED0029,Oral Care Product Regular Gel,Personal Care,Gel,Generic,129.1,154.53,SUP007,67,False
+MED0030,Glucose Meter Regular Cream,Medical Devices,Cream,Generic,115.27,159.2,SUP005,40,True
+MED0031,Diclofenac Plus Capsule,Pain Relief,Capsule,Generic,8.24,9.61,SUP006,54,True
+MED0032,Antibacterial Blend Low Tablet,Antibiotics,Tablet,Generic,65.87,93.71,SUP005,19,True
+MED0033,Zinc Supplement Regular Capsule,Vitamins & Supplements,Capsule,Branded,137.78,204.27,SUP002,54,True
+MED0034,Probiotic Blend Plus Capsule,Digestive Health,Capsule,Generic,18.0,21.82,SUP005,49,True
+MED0035,Cough Relief Plus Tablet,Allergy & Respiratory,Tablet,Generic,139.58,194.73,SUP004,73,True
+MED0036,Hydrating Gel Low Spray,Dermatology,Spray,Generic,139.77,170.77,SUP003,34,True
+MED0037,Wound Care Kit Standard Syrup,First Aid,Syrup,Branded,115.81,153.27,SUP004,72,True
+MED0038,Chronic Care Pack Regular Solution,Chronic Care,Solution,Generic,125.72,194.42,SUP003,33,True
+MED0039,Personal Care Kit Regular Solution,Personal Care,Solution,Generic,42.59,50.49,SUP001,65,True
+MED0040,Medical Mask Pack Plus Spray,Medical Devices,Spray,Generic,82.26,95.18,SUP006,49,True
+MED0041,Analgesic Blend Standard Gel,Pain Relief,Gel,Generic,141.98,210.49,SUP005,34,True
+MED0042,Doxycycline Standard Tablet,Antibiotics,Tablet,Generic,28.98,36.55,SUP006,76,True
+MED0043,Iron Supplement Standard Capsule,Vitamins & Supplements,Capsule,Generic,40.29,46.66,SUP003,53,False
+MED0044,Digestive Aid Standard Capsule,Digestive Health,Capsule,Generic,65.61,77.09,SUP001,15,True
+MED0045,Respiratory Blend Plus Spray,Allergy & Respiratory,Spray,Branded,100.01,151.68,SUP003,54,True
+MED0046,Barrier Cream Plus Capsule,Dermatology,Capsule,Branded,19.37,28.41,SUP002,39,True
+MED0047,First Aid Gel Plus Solution,First Aid,Solution,Generic,36.8,49.1,SUP006,65,True
+MED0048,Monitoring Accessory Plus Spray,Chronic Care,Spray,Generic,28.35,36.3,SUP004,60,True
+MED0049,Moisturizer Regular Solution,Personal Care,Solution,Generic,21.4,31.1,SUP007,37,True
+MED0050,First Aid Scissors Low Cream,Medical Devices,Cream,Branded,117.61,138.67,SUP007,15,True
+MED0051,Paracetamol Standard Capsule,Pain Relief,Capsule,Generic,76.58,89.58,SUP001,26,False
+MED0052,Amoxicillin Regular Gel,Antibiotics,Gel,Generic,149.83,202.29,SUP006,52,True
+MED0053,Vitamin C Regular Gel,Vitamins & Supplements,Gel,Generic,162.37,223.46,SUP004,24,True
+MED0054,Omeprazole Standard Solution,Digestive Health,Solution,Generic,136.28,155.86,SUP006,14,False
+MED0055,Cetirizine Regular Device,Allergy & Respiratory,Device,Branded,142.87,166.12,SUP001,10,True
+MED0056,Moisturizing Cream Low Cream,Dermatology,Cream,Generic,112.76,132.9,SUP001,79,True
+MED0057,Antiseptic Solution Regular Syrup,First Aid,Syrup,Generic,50.65,67.92,SUP001,67,True
+MED0058,Blood Pressure Support Plus Solution,Chronic Care,Solution,Generic,108.76,165.36,SUP006,62,False
+MED0059,Hand Sanitizer Regular Syrup,Personal Care,Syrup,Generic,111.51,171.78,SUP004,11,False
+MED0060,Digital Thermometer Regular Gel,Medical Devices,Gel,Branded,154.03,230.43,SUP001,60,True
+MED0061,Ibuprofen Low Solution,Pain Relief,Solution,Generic,70.15,102.1,SUP008,53,True
+MED0062,Azithromycin Low Syrup,Antibiotics,Syrup,Generic,102.4,157.04,SUP004,47,True
+MED0063,Vitamin D Low Gel,Vitamins & Supplements,Gel,Generic,41.01,48.57,SUP008,59,True
+MED0064,Antacid Standard Gel,Digestive Health,Gel,Generic,79.25,112.89,SUP001,47,True
+MED0065,Loratadine Plus Syrup,Allergy & Respiratory,Syrup,Generic,160.47,240.11,SUP006,68,True
+MED0066,Antiseptic Cream Standard Tablet,Dermatology,Tablet,Generic,123.7,148.75,SUP006,70,False
+MED0067,Sterile Dressing Low Gel,First Aid,Gel,Branded,54.41,69.86,SUP007,26,True
+MED0068,Glucose Test Strips Standard Syrup,Chronic Care,Syrup,Branded,12.8,16.11,SUP004,60,True
+MED0069,Skin Cleanser Standard Cream,Personal Care,Cream,Generic,30.55,41.05,SUP006,34,True
+MED0070,Blood Pressure Monitor Plus Gel,Medical Devices,Gel,Generic,34.71,46.11,SUP004,77,True
+MED0071,Naproxen Plus Spray,Pain Relief,Spray,Generic,115.77,157.67,SUP005,66,True
+MED0072,Cefalexin Regular Tablet,Antibiotics,Tablet,Branded,85.72,125.41,SUP002,13,True
+MED0073,Multivitamin Plus Cream,Vitamins & Supplements,Cream,Generic,25.01,35.63,SUP002,22,False
+MED0074,Oral Rehydration Salts Low Capsule,Digestive Health,Capsule,Generic,84.96,115.27,SUP001,61,True
+MED0075,Saline Spray Low Device,Allergy & Respiratory,Device,Generic,143.5,202.98,SUP002,71,True
+MED0076,Skin Relief Ointment Standard Syrup,Dermatology,Syrup,Generic,139.53,194.87,SUP005,32,True
+MED0077,Bandage Roll Plus Gel,First Aid,Gel,Generic,122.13,167.67,SUP006,61,True
+MED0078,Heart Health Product Regular Gel,Chronic Care,Gel,Generic,21.29,28.04,SUP002,15,True
+MED0079,Oral Care Product Plus Solution,Personal Care,Solution,Generic,126.13,146.38,SUP004,73,True
+MED0080,Glucose Meter Standard Tablet,Medical Devices,Tablet,Generic,117.89,152.83,SUP003,29,True
+MED0081,Diclofenac Plus Tablet,Pain Relief,Tablet,Branded,60.7,76.65,SUP007,25,True
+MED0082,Antibacterial Blend Standard Gel,Antibiotics,Gel,Generic,57.09,73.73,SUP004,22,True
+MED0083,Zinc Supplement Regular Capsule,Vitamins & Supplements,Capsule,Generic,151.98,220.03,SUP006,23,True
+MED0084,Probiotic Blend Plus Syrup,Digestive Health,Syrup,Generic,59.26,91.24,SUP007,39,False
+MED0085,Cough Relief Standard Device,Allergy & Respiratory,Device,Branded,64.75,92.98,SUP005,15,False
+MED0086,Hydrating Gel Low Capsule,Dermatology,Capsule,Generic,111.46,159.23,SUP007,62,False
+MED0087,Wound Care Kit Low Device,First Aid,Device,Branded,122.0,170.89,SUP003,51,False
+MED0088,Chronic Care Pack Standard Device,Chronic Care,Device,Generic,138.86,199.45,SUP008,12,True
+MED0089,Personal Care Kit Regular Gel,Personal Care,Gel,Generic,46.95,57.72,SUP001,39,True
+MED0090,Medical Mask Pack Low Solution,Medical Devices,Solution,Branded,128.72,189.65,SUP002,30,True
+MED0091,Analgesic Blend Standard Solution,Pain Relief,Solution,Branded,169.64,262.51,SUP006,59,True
+MED0092,Doxycycline Plus Syrup,Antibiotics,Syrup,Generic,86.08,97.65,SUP007,43,True
+MED0093,Iron Supplement Plus Capsule,Vitamins & Supplements,Capsule,Branded,167.26,250.4,SUP001,25,False
+MED0094,Digestive Aid Low Tablet,Digestive Health,Tablet,Generic,20.53,29.16,SUP005,10,True
+MED0095,Respiratory Blend Regular Solution,Allergy & Respiratory,Solution,Generic,52.08,67.29,SUP001,59,True
+MED0096,Barrier Cream Plus Device,Dermatology,Device,Generic,129.65,195.64,SUP005,32,True
+MED0097,First Aid Gel Plus Capsule,First Aid,Capsule,Generic,131.45,180.6,SUP007,65,True
+MED0098,Monitoring Accessory Standard Syrup,Chronic Care,Syrup,Generic,82.28,93.9,SUP008,27,True
+MED0099,Moisturizer Regular Gel,Personal Care,Gel,Generic,88.91,122.36,SUP007,19,True
+MED0100,First Aid Scissors Plus Cream,Medical Devices,Cream,Generic,82.1,126.22,SUP005,19,True
+MED0101,Paracetamol Plus Capsule,Pain Relief,Capsule,Generic,112.75,169.46,SUP006,62,True
+MED0102,Amoxicillin Low Spray,Antibiotics,Spray,Generic,149.78,208.25,SUP007,11,False
+MED0103,Vitamin C Standard Syrup,Vitamins & Supplements,Syrup,Branded,23.55,31.08,SUP008,37,True
+MED0104,Omeprazole Low Spray,Digestive Health,Spray,Generic,154.79,218.66,SUP001,24,True
+MED0105,Cetirizine Regular Capsule,Allergy & Respiratory,Capsule,Generic,94.12,141.12,SUP004,49,True
+MED0106,Moisturizing Cream Low Capsule,Dermatology,Capsule,Generic,48.23,63.11,SUP005,75,True
+MED0107,Antiseptic Solution Regular Gel,First Aid,Gel,Generic,13.73,20.61,SUP008,14,True
+MED0108,Blood Pressure Support Plus Gel,Chronic Care,Gel,Generic,164.83,253.81,SUP006,68,False
+MED0109,Hand Sanitizer Standard Cream,Personal Care,Cream,Generic,122.81,147.48,SUP007,71,False
+MED0110,Digital Thermometer Plus Capsule,Medical Devices,Capsule,Branded,20.27,25.23,SUP002,46,True
+MED0111,Ibuprofen Standard Device,Pain Relief,Device,Branded,43.12,51.6,SUP005,31,True
+MED0112,Azithromycin Regular Gel,Antibiotics,Gel,Generic,165.77,249.29,SUP002,28,True
+MED0113,Vitamin D Standard Device,Vitamins & Supplements,Device,Generic,28.97,41.72,SUP002,42,True
+MED0114,Antacid Plus Gel,Digestive Health,Gel,Branded,21.42,29.63,SUP008,10,True
+MED0115,Loratadine Low Solution,Allergy & Respiratory,Solution,Branded,134.51,164.7,SUP005,28,True
+MED0116,Antiseptic Cream Regular Cream,Dermatology,Cream,Branded,31.31,41.12,SUP008,30,True
+MED0117,Sterile Dressing Regular Device,First Aid,Device,Generic,110.6,151.59,SUP002,28,True
+MED0118,Glucose Test Strips Plus Gel,Chronic Care,Gel,Generic,116.06,178.79,SUP007,36,False
+MED0119,Skin Cleanser Regular Device,Personal Care,Device,Generic,147.8,202.97,SUP005,48,True
+MED0120,Blood Pressure Monitor Plus Syrup,Medical Devices,Syrup,Branded,158.9,178.31,SUP006,67,True
+MED0121,Naproxen Regular Tablet,Pain Relief,Tablet,Generic,169.35,210.03,SUP004,80,False
+MED0122,Cefalexin Plus Syrup,Antibiotics,Syrup,Generic,12.0,14.44,SUP005,31,True
+MED0123,Multivitamin Standard Spray,Vitamins & Supplements,Spray,Branded,142.44,180.93,SUP005,57,True
+MED0124,Oral Rehydration Salts Standard Syrup,Digestive Health,Syrup,Branded,38.81,43.51,SUP003,20,True
+MED0125,Saline Spray Plus Tablet,Allergy & Respiratory,Tablet,Branded,79.21,97.14,SUP004,80,False
+MED0126,Skin Relief Ointment Standard Device,Dermatology,Device,Generic,67.07,82.36,SUP005,60,False
+MED0127,Bandage Roll Low Tablet,First Aid,Tablet,Generic,35.6,41.63,SUP001,59,True
+MED0128,Heart Health Product Standard Spray,Chronic Care,Spray,Branded,107.91,146.25,SUP001,42,True
+MED0129,Oral Care Product Low Cream,Personal Care,Cream,Generic,159.45,200.2,SUP007,51,False
+MED0130,Glucose Meter Low Cream,Medical Devices,Cream,Generic,109.29,137.73,SUP001,23,True
+MED0131,Diclofenac Plus Cream,Pain Relief,Cream,Generic,107.92,164.29,SUP002,45,False
+MED0132,Antibacterial Blend Regular Solution,Antibiotics,Solution,Generic,81.06,108.48,SUP005,34,True
+MED0133,Zinc Supplement Low Solution,Vitamins & Supplements,Solution,Generic,31.07,38.39,SUP007,17,True
+MED0134,Probiotic Blend Regular Gel,Digestive Health,Gel,Generic,21.48,31.36,SUP005,69,True
+MED0135,Cough Relief Plus Device,Allergy & Respiratory,Device,Generic,64.06,87.5,SUP002,65,True
+MED0136,Hydrating Gel Standard Device,Dermatology,Device,Generic,34.05,45.28,SUP007,23,False
+MED0137,Wound Care Kit Plus Cream,First Aid,Cream,Generic,85.77,101.64,SUP003,13,True
+MED0138,Chronic Care Pack Plus Solution,Chronic Care,Solution,Generic,119.97,152.06,SUP006,13,False
+MED0139,Personal Care Kit Plus Solution,Personal Care,Solution,Generic,133.83,161.84,SUP007,80,True
+MED0140,Medical Mask Pack Low Capsule,Medical Devices,Capsule,Generic,97.15,114.88,SUP003,45,False
+MED0141,Analgesic Blend Low Solution,Pain Relief,Solution,Generic,76.75,100.34,SUP006,78,True
+MED0142,Doxycycline Standard Gel,Antibiotics,Gel,Generic,25.09,35.24,SUP004,36,True
+MED0143,Iron Supplement Regular Device,Vitamins & Supplements,Device,Generic,129.99,179.92,SUP001,39,True
+MED0144,Digestive Aid Regular Tablet,Digestive Health,Tablet,Generic,132.87,202.58,SUP006,69,True
+MED0145,Respiratory Blend Low Gel,Allergy & Respiratory,Gel,Generic,117.5,152.91,SUP005,53,True
+MED0146,Barrier Cream Plus Device,Dermatology,Device,Generic,64.38,83.57,SUP007,47,False
+MED0147,First Aid Gel Plus Gel,First Aid,Gel,Branded,96.32,128.25,SUP002,25,False
+MED0148,Monitoring Accessory Standard Capsule,Chronic Care,Capsule,Generic,127.82,193.02,SUP007,71,True

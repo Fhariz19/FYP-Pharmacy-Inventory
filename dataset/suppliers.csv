@@ -1,0 +1,9 @@
+supplier_id,supplier_name,supplier_type,country,lead_time_days,is_active
+SUP001,Delta MedSupply,Wholesaler,Egypt,9,True
+SUP002,Nile Pharma Distribution,Distributor,Egypt,8,True
+SUP003,Crescent Healthcare,Manufacturer,Egypt,2,True
+SUP004,Pioneer Medical Trade,Distributor,Egypt,6,True
+SUP005,Blue Lotus Pharma,Wholesaler,Egypt,6,True
+SUP006,Eastern Remedies,Manufacturer,Egypt,5,True
+SUP007,Cairo Health Logistics,Distributor,Egypt,3,True
+SUP008,Horizon Medical Supply,Wholesaler,Egypt,8,True
